@@ -10,8 +10,8 @@ const AVATAR = '/images/assistant-avatar.jpg';
 const STARTERS = [
   {
     key: 'pm', icon: '🧭', label: 'PM or designer?', q: 'What makes Brian a PM, not just a designer?',
-    a: 'Brian leads with the problem, the segment and the business case, then designs to prove it. Across four products he chose who to build for, decided what to cut, and set a north-star metric for each.\n\nAt C.O.T he shipped the top two of six research needs and deferred gamification so booking and payment came first. His decade in enterprise SaaS sales means he is used to revenue, stakeholders and saying no.',
-    sources: [{ title: 'C.O.T case study', href: '/work/cot' }],
+    a: 'Brian leads with the problem, the segment and the business case, then designs to prove it. Across four products he chose who to build for, decided what to cut, and set a north-star metric for each.\n\nAt COT he shipped the top two of six research needs; he advocated gamification, but the client put booking and payment first, so gamification moved to the later roadmap. His decade in enterprise SaaS sales means he is used to revenue, stakeholders and saying no.',
+    sources: [{ title: 'COT case study', href: '/work/cot' }],
   },
   {
     key: 'prepare', icon: '🌦️', label: 'Prepaired in 60 seconds', q: 'Walk me through Prepaired in 60 seconds',
