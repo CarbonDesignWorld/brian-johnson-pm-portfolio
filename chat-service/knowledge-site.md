@@ -10,11 +10,11 @@ This is everything the assistant may use. It comes from brianjohnson.work. Anyth
 
 # Brian Johnson
 
-I lead products from customer problem to shipped result: deciding what to build, what to cut and how to measure it. Four products so far, from research to launch or handoff.
+0-to-1 product manager building AI products. I lead from customer problem to shipped result: deciding what to build, what to cut and how to measure it, backed by a decade of B2B SaaS and enterprise go-to-market. Four products so far, from research to launch or handoff.
 
 Focus
 
-Product management, 0 to 1
+Applied AI product management, 0 to 1
 Path
 
 Sales → Design → Product
@@ -25,7 +25,7 @@ Email
 
 bjohnson1041@gmail.com
 
-Open to Product Manager roles
+Open to Applied AI Product Manager roles
 
 Four products, from concept to shipped: each case study leads with the decision, the trade-off and the result.
 
@@ -42,7 +42,7 @@ A weather app that tells you what to wear and pack
 Live
 Consumer AI
 
-🎓 C.O.T
+🎓 COT
 
 Tutoring rebuilt around prepaid credits and recurring revenue
 
@@ -75,17 +75,17 @@ Product offering |
 Prepaired |
 Applied AI Product Lead (Founder) |
 2026 – Present |
-Weather-driven decision app that turns the forecast and your calendar into what to wear and pack; live with 50 users, mobile launch planned for January |
+Took Prepaired from idea to a live product with 50 users, raising confidence in what to wear by 33% and halving daily weather checks; mobile launch planned for January |
 
 Carbon Design World |
 Product Solutions & Innovation Manager (Founder) |
 2024 – Present |
-Product agency I founded: product strategy, design and go-to-market for client and in-house AI products, from discovery through MVP and launch plan |
+Product agency: product strategy, UX and go-to-market as a strategic partner to early-stage teams, turning ideas into scoped MVPs and launch plans |
 
 Notion |
 Enterprise Solutions Account Manager |
 2022 – 2024 |
-Connected workspace for docs, wikis and projects; enterprise accounts, pilots and project management betas |
+Advised product, engineering, design and finance leaders on consolidating their tools onto Notion; led enterprise pilots and project management betas |
 
 Bravely |
 Enterprise Account Executive |
@@ -131,7 +131,7 @@ Segment
 Urban professionals first, travelers second
 Traction
 
-Live with 50 users; in a 50-participant, 5-day questionnaire, decision confidence rose from 3 to 4 of 5
+Live with 50 users; in a 50-participant, 5-day questionnaire, decision confidence rose 33% (3 to 4 of 5) and daily weather checks fell by about half
 North star
 
 Daily return rate
@@ -269,14 +269,14 @@ v0.3 | Travel and shopping, calendar integrations, AI that learns your routine |
 The trade-off I'm watching: sign-up adds friction to the instant first answer that drives activation. People get the answer first and sign up only to customize; if sign-up doesn't lift daily return, it gates nothing.
 
 ← All work
-Next: 🎓 C.O.T →
+Next: 🎓 COT →
 
 
-=== SOURCE: Case study: C.O.T (/work/cot) ===
+=== SOURCE: Case study: COT (/work/cot) ===
 
 🎓
 
-# C.O.T
+# COT
 
 COT’s tutoring ran on intake forms and phone calls. We turned it into a self-serve app where learners sign up, get matched, book and prepay.
 
@@ -286,7 +286,7 @@ MVP, lightweight version shipped
 
 Client
 
-COT, an online tutoring company (under NDA)
+COT, an online tutoring company with 5,000+ customers (under NDA)
 
 My role
 
@@ -318,7 +318,7 @@ Figma, Notion
 
 Result
 
-I turned COT’s form-and-phone-call intake into a self-serve mobile flow, with one other designer, in a 6-week client engagement. We narrowed 25 feature ideas to an 8-feature MVP; the prototype reached 100% task success with 4 testers and is now in development with COT’s engineering team.
+I turned COT’s form-and-phone-call intake into a self-serve mobile flow, with one other designer, in a 6-week client engagement. We narrowed 25 feature ideas to an 8-feature MVP; the prototype reached 100% task success with 4 testers. I owned the prepaid checkout: 65% of customers had booked one session at a time, and in a live prototype with about 100 customers, 90% chose multi-session bundles. A lightweight version has shipped.
 
 ## 1. Background
 
@@ -610,7 +610,7 @@ High-spending professionals with textured hair
 
 Research
 
-6 interviews, U.S. and Indonesia, ages 20s to 40s
+6 interviews (U.S. and Indonesia, ages 20s to 40s), then 50+ survey responses across the U.S., Europe and Asia
 
 Tested with
 
@@ -622,7 +622,7 @@ Routine followed for 3+ weeks
 
 Stack
 
-Figma, Maze, Notion; LLM feasibility in Lovable
+Figma, Maze, Notion, Claude; LLM feasibility in Lovable
 
 Result
 
@@ -745,6 +745,7 @@ Understanding the user | Photo analysis plus lifestyle questions | Hair type alo
 AI’s role | Explain the why in plain language | Just output a routine | Trust comes before automation
 
 Feedback | Thumbs up or down on every result | No feedback loop | Users get control; the model learns
+When the AI misses | A failure-learning loop that classifies each miss (image quality, lighting, obstruction) and asks the user to describe their hair | A silent wrong answer | Each correction feeds back, so the system improves without manual labeling
 
 🧩
 
@@ -910,7 +911,7 @@ P4 | AI hairstyle recommendation | L | Cut
 
 P4 | Photo inspiration wall | XS | Cut
 
-← 🎓 C.O.T Next: 🔧 GoTukang →
+← 🎓 COT Next: 🔧 GoTukang →
 
 
 
@@ -1262,7 +1263,7 @@ Apr 29, 2026 |
 
 # Contact
 
-Open to Product Manager roles: remote, hybrid or on-site, based in New York City. The fastest way to reach me is a short call.
+Open to Applied AI Product Manager roles: remote, hybrid or on-site, based in New York City. The fastest way to reach me is a short call.
 
 ## Book time
 
@@ -1281,7 +1282,7 @@ Pick a time →
 ✉️Emailbjohnson1041@gmail.com
 💼LinkedInin/employeenumberone
 💻GitHubCarbonDesignWorld
-📄ResumePDF · Oct 2026
+📄ResumePDF · Dec 2026
 
 💬
 Have a quick question first? Brian's AI assistant can answer from his case studies and resume.
